@@ -3,99 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil Pessoal - João Victor Luiz - Kojão</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio | João Victor (Kojão)</title>
 </head>
 <body>
 
-    <header>
-        <h1>João Victor Luiz de Souza</h1>
-        <p>Estudante de Ciência da Computação - Unemat</p>
+    <header class="header">
+        <a href="#" class="logo">Kojão<span>.Dev</span></a>
 
-        <nav>
-            <ul>
-                <li><a href="#sobre">Sobre Mim</a></li>
-                <li><a href="#formacao">Formação e Habilidades</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
+        <nav class="navbar">
+            <a href="#home" class="active">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#contato">Contato</a>
         </nav>
+
+        <div class="bx bx-menu" id="menu-icon"></div>
     </header>
 
-    <main>
-        
-        <section id="sobre">
-            <h2>Sobre Mim</h2>
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Olá, eu sou o</h3>
+            <h1>João Victor Luiz</h1>
+            <h3>Estudante de <span class="text-animate">Ciência da Computação</span></h3>
+            <p>Também conhecido como "Kojão". Atualmente cursando o 6º semestre na Unemat. Apaixonado por tecnologia, eletrônica e em busca constante de aprendizado.</p>
             
-            <img 
-                src="img01.jpg" 
-                alt="João Victor representando a Unemat durante a CPBR 2024"
-                width="400"
-                height="500"
-            >
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="mailto:joao.victor18@unemat.br"><i class='bx bxs-envelope'></i></a>
+            </div>
+            
+            <a href="#contato" class="btn">Entre em Contato</a>
+        </div>
 
+        <div class="home-img">
+            <img src="img01.jpg" alt="Foto de Perfil do João Victor">
+        </div>
+    </section>
+
+    <section class="about" id="sobre">
+        <div class="about-img">
+            <img src="img01.jpg" alt="João Victor na CPBR">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">Sobre <span>Mim</span></h2>
+            <h3>Estudante & Futuro Desenvolvedor</h3>
             <p>
-                Sou João Victor Luiz de Souza, também conhecido pelos meus amigos e pessoas próximas como "Kojão". Estudante de Ciência da Computação na Unemat em Alto Araguaia.
+                Sou João Victor Luiz de Souza, acadêmico da Unemat em Alto Araguaia. 
+                Minha jornada na tecnologia é movida pela curiosidade. Busco especialização em 
+                programação e eletrônica, e tenho um forte interesse pela área de ensino, 
+                pois acredito que compartilhar conhecimento é a melhor forma de aprender.
             </p>
-            <p>
-                Atualmente, estou cursando o 6º semestre, e busco aprendizado para seguir profissionalmente, independentemente do ramo da tecnologia.
-            </p>
-            <p>
-                Meu objetivo é aumentar meu conhecimento, especializando-me em programação e eletrônica e, possivelmente, a área do ensino.
-            </p>
-        </section>
+            <a href="#" class="btn">Ler Mais</a>
+        </div>
+    </section>
 
-        <section id="formacao">
-            <h2>Formação e Habilidades</h2>
+    <section class="skills" id="skills">
+        <h2 class="heading">Minhas <span>Habilidades</span></h2>
+        
+        <div class="skills-container">
+            <div class="skill-box">
+                <i class='bx bxl-c-plus-plus'></i>
+                <h3>C++</h3>
+                <p>Conhecimento básico e lógica de programação estruturada.</p>
+            </div>
 
-            <h3>Habilidades Técnicas </h3>
-            <ul>
-                <li>C++ (Básico)</li>
-                <li>Eletrônica (Básico)</li>
-                <li>Banco de Dados (Básico)</li>
-            </ul>
+            <div class="skill-box">
+                <i class='bx bxs-chip'></i>
+                <h3>Eletrônica</h3>
+                <p>Projetos com Arduino e componentes básicos.</p>
+            </div>
 
-            <h3>Experiência</h3>
-            <ol>
-                <li>Ainda sem nenhuma experiência no ramo da tecnologia.</li>
-            </ol>
-        </section>
+            <div class="skill-box">
+                <i class='bx bxs-data'></i>
+                <h3>Banco de Dados</h3>
+                <p>Fundamentos de SQL e modelagem de dados.</p>
+            </div>
+        </div>
+    </section>
 
-        <section id="contato">
-            <h2>Entre em Contato</h2>
-            <p>Preencha o formulário abaixo ou utilize meu e-mail: joao.victor18@unemat.br</p>
+    <section class="contact" id="contato">
+        <h2 class="heading">Fale <span>Comigo</span></h2>
 
-            <form action="#" method="POST">
-                
-                <div>
-                    <label for="nome">Nome:</label><br>
-                    <input type="text" id="nome" name="nome" required>
-                </div>
+        <form action="#" id="contactForm" novalidate>
+            <div class="input-box">
+                <input type="text" id="nome" placeholder="Nome Completo">
+                <input type="email" id="email" placeholder="Endereço de E-mail">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Número de Telefone (Opcional)">
+                <input type="text" placeholder="Assunto">
+            </div>
+            <textarea id="mensagem" cols="30" rows="10" placeholder="Sua Mensagem"></textarea>
+            <input type="submit" value="Enviar Mensagem" class="btn">
+        </form>
+    </section>
 
-                <br>
-                
-                <div>
-                    <label for="email">E-mail:</label><br>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <br>
-                
-                <div>
-                    <label for="mensagem">Mensagem:</label><br>
-                    <textarea id="mensagem" name="mensagem" rows="4" cols="50" required></textarea>
-                </div>
-
-                <br>
-                
-                <button type="submit">Enviar Contato</button>
-
-            </form>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Página desenvolvida por João Victor Luiz de Souza &ndash; Kojão &ndash; 2025</p>
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2025 João Victor (Kojão) | Unemat. Todos os direitos reservados.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
